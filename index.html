@@ -1,82 +1,306 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-bs-theme="dark" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marcel Jesus Dias · Professor e pesquisador</title>
+  <meta name="description" content="Marcel Jesus Dias, professor EBTT do IFMT Campus Cáceres e doutorando em Biotecnologia e Biodiversidade (UNEMAT). Computação aplicada, visão computacional, LiDAR e geotecnologias.">
+  <meta name="theme-color" content="#071216">
+  <meta property="og:title" content="Marcel Jesus Dias">
+  <meta property="og:description" content="Professor EBTT no IFMT Cáceres. Pesquisa em LiDAR, gêmeos digitais e biodiversidade.">
+  <meta property="og:image" content="https://marceldias.github.io/assets/img/hero.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23071216'/%3E%3Ctext x='16' y='22' font-size='16' font-family='Arial' font-weight='700' text-anchor='middle' fill='%235ee6a8'%3EMD%3C/text%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/img/hero.webp">
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#nav" data-bs-offset="80" tabindex="0">
 
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Marcel Dias</title>
-        <!-- CSS: Inside head tag -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
-            integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-        <!-- Devicon: Programming languages icons -->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
-    </head>
+  <!-- Navegação -->
+  <nav id="nav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#topo"><span class="text-accent">Marcel</span> Dias</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#formacao">Formação</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">Experiência</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pesquisa">Pesquisa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#premios">Prêmios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-    <body>
-        <nav class="navbar navbar-dark navbar-expand-lg bg-dark ">
-            <div class="container-fluid">
-                <div class="mx-4">
-                    <a class="navbar-brand" href="https://marceldias.github.io/">Marcel Dias</a>
-                </div>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                    data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false"
-                    aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link" href="https://www.marceldias.com.br/">HomePage</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="http://lattes.cnpq.br/2618362345115021">Lattes</a>
-                        </li>
-                         <li class="nav-item">
-                            <a class="nav-link" href="https://www.youtube.com/c/ProfessorMarcel">Youtube</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="https://www.instagram.com/marceldiasprof">Instagram</a>
-                        </li>
-                       <li class="nav-item">
-                            <a class="nav-link" href="https://www.linkedin.com/in/marceljdias/">Linkedin</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="https://rifa.digital/s/ajuda-aos-pets-ifmt10280">Rifa-Digital</a>
-                        </li>
-                    </ul>
-                </div>
+  <!-- Hero -->
+  <header id="topo" class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7 reveal">
+          <p class="eyebrow mb-3">Professor · Pesquisador · Computação aplicada</p>
+          <h1 class="display-3 fw-bold mb-3">Marcel Jesus Dias</h1>
+          <p class="lead mb-4">
+            Professor EBTT no <strong>IFMT Campus Cáceres</strong> e doutorando em Biotecnologia e Biodiversidade
+            na <strong>UNEMAT</strong>, pesquisando <span class="text-accent">gêmeos digitais de florestas com LiDAR</span>.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a href="#pesquisa" class="btn btn-accent btn-lg">Conheça a pesquisa</a>
+            <a href="http://lattes.cnpq.br/2618362345115021" class="btn btn-outline-light btn-lg" target="_blank" rel="noopener">
+              <i class="bi bi-file-earmark-person"></i> Currículo Lattes
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5 text-center reveal">
+          <img src="assets/img/marcel.webp" width="600" height="737" class="hero-photo img-fluid" alt="Foto de Marcel Jesus Dias">
+        </div>
+      </div>
+    </div>
+    <a href="#sobre" class="scroll-hint" aria-label="Rolar para Sobre"><i class="bi bi-chevron-down"></i></a>
+  </header>
+
+  <main>
+    <!-- Sobre -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Sobre</h2>
+        <div class="row g-5">
+          <div class="col-lg-7 reveal">
+            <p>
+              Sou professor do Ensino Básico, Técnico e Tecnológico do Instituto Federal de Mato Grosso (IFMT),
+              Campus Cáceres, desde 2021, onde leciono disciplinas da área de informática. No campus, fui
+              Diretor de Ensino e, antes, Coordenador Geral de Ensino.
+            </p>
+            <p>
+              Atualmente curso o doutorado em Biotecnologia e Biodiversidade na UNEMAT, como bolsista FAPEMAT.
+              Minha tese desenvolve um <strong>gêmeo digital de áreas florestais</strong> a partir de varreduras
+              LiDAR aéreas e terrestres, para estimar estrutura e biomassa da vegetação.
+            </p>
+            <p class="mb-0">
+              Tenho mestrado em Ciência da Computação pela UFABC e bacharelado pela UNEMAT. Antes da carreira
+              docente, trabalhei como analista de sistemas e de informações técnicas florestais na Veracel Celulose,
+              experiência que hoje se encontra com a pesquisa em florestas.
+            </p>
+          </div>
+          <div class="col-lg-5 reveal">
+            <div class="row g-3">
+              <div class="col-6"><div class="stat"><span class="stat-num">2007</span><span class="stat-label">docente desde</span></div></div>
+              <div class="col-6"><div class="stat"><span class="stat-num">2021</span><span class="stat-label">no IFMT Cáceres</span></div></div>
+              <div class="col-6"><div class="stat"><span class="stat-num">LiDAR</span><span class="stat-label">aéreo e terrestre</span></div></div>
+              <div class="col-6"><div class="stat"><span class="stat-num">11×</span><span class="stat-label">prêmios de destaque</span></div></div>
             </div>
-        </nav>
-
-        <div class="container my-4 ">
-            <div class="row justify-content-center">
-                <div class="col-lg mb-lg-4">
-                    <img src="Marcel_foto.png" class="img-fluid" alt="" srcset="">
-                </div>
-                <div class="col-lg mx-2 align-self-center">
-                    <div class="my-3">
-                        <h1 class="text-center">Marcel Jesus Dias é </h1>
-                         <p>professor do Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso - IFMT Campus Cáceres, 
-                             onde leciona disciplinas técnicas da área de informática. É coordenador geral de ensino do Campus. 
-                             Está como líder do Grupo de Pesquisa em Informática na Educação - GPIE do IFMT. 
-                             Possui mestrado em Ciência da Computação pela Universidade Federal do ABC (2013) e 
-                             Bacharelado em Ciência da Computação pela Universidade do Estado de Mato Grosso (2005). 
-                             Fez especialização em Administração de Sistemas de Informação pela Universidade Federal de Lavras (2007) e 
-                             MBA Executivo em Negócios pela Universidade Norte do Paraná (2010). 
-                             Sua experiência profissional inclui vários anos (de 2006 a 2011) como Analista de Informações Técnicas Florestais e 
-                             Analista de Sistemas na Multinacional de Papel e Celulose, Veracel Celulose. 
-                             Já atuou por vários anos como docente no Ensino Superior (de 2007 a 2020). 
-                             Tem atuado nas áreas de Interação Humano-Computador, Informática na Educação e Sistemas Colaborativos.
-                        </p>
-                    </div>
-                </div>
+            <h3 class="h6 text-uppercase text-secondary mt-4 mb-3">Áreas de interesse</h3>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="chip">Computação aplicada</span>
+              <span class="chip">Visão computacional</span>
+              <span class="chip">Geotecnologias</span>
+              <span class="chip">LiDAR</span>
+              <span class="chip">Gêmeos digitais</span>
+              <span class="chip">Biodiversidade</span>
+              <span class="chip">Sustentabilidade</span>
+              <span class="chip">Informática na educação</span>
             </div>
-           
-        <!-- JavaScript: Above <body>  -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
-            integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
-            crossorigin="anonymous"></script>
-    </body>
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <!-- Formação -->
+    <section id="formacao" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Formação</h2>
+        <div class="row g-4">
+          <div class="col-md-6 col-xl-3 reveal">
+            <article class="card-edu">
+              <span class="badge-year">2025 – atual</span>
+              <h3>Doutorado em Biotecnologia e Biodiversidade</h3>
+              <p class="inst">UNEMAT · bolsista FAPEMAT</p>
+              <p>Gêmeo digital de áreas florestais com LiDAR aéreo e terrestre.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 reveal">
+            <article class="card-edu">
+              <span class="badge-year">2011 – 2013</span>
+              <h3>Mestrado em Ciência da Computação</h3>
+              <p class="inst">UFABC</p>
+              <p>Solução móvel para detecção de sonolência em motoristas.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 reveal">
+            <article class="card-edu">
+              <span class="badge-year">2006 – 2010</span>
+              <h3>Especialização e MBA</h3>
+              <p class="inst">UFLA · UNOPAR</p>
+              <p>Administração de Sistemas de Informação (UFLA, 2007) e MBA Executivo em Negócios (UNOPAR, 2010).</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl-3 reveal">
+            <article class="card-edu">
+              <span class="badge-year">2001 – 2005</span>
+              <h3>Bacharelado em Ciência da Computação</h3>
+              <p class="inst">UNEMAT</p>
+              <p>Universidade do Estado de Mato Grosso.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiência -->
+    <section id="experiencia" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Experiência</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="tl-date">2021 – atual</span>
+            <h3>Professor EBTT · IFMT Campus Cáceres</h3>
+            <p>Docente da área de informática. Na gestão, foi Diretor de Ensino (2025), Coordenador Geral de Ensino
+              (2023–2025) e Gestor do Núcleo de Educação a Distância (2022–2023). Em 2021 coordenou a EaD em Rondonópolis.</p>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">2014 – 2021</span>
+            <h3>Professor · UNEMAT</h3>
+            <p>Docente no ensino superior, incluindo cursos da Universidade Aberta do Brasil (2020–2021).</p>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">2014 – 2020</span>
+            <h3>Professor · FAPAN</h3>
+            <p>Docente e coordenador do curso de Sistemas de Informação (2018–2019).</p>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">2012</span>
+            <h3>Assistente docente · UFABC</h3>
+            <p>Apoio a disciplinas durante o mestrado.</p>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">2006 – 2011</span>
+            <h3>Analista de Sistemas · Veracel Celulose</h3>
+            <p>Analista de informações técnicas florestais e de sistemas em empresa de papel e celulose.</p>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">2007 – 2011</span>
+            <h3>Docência e tutoria · FATMSG e UNOPAR</h3>
+            <p>Professor na FATMSG (2007–2009) e tutor na UNOPAR (2008–2011).</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Pesquisa e projetos -->
+    <section id="pesquisa" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title reveal">Pesquisa e projetos</h2>
+        <div class="row g-4">
+          <div class="col-lg-6 reveal">
+            <article class="card-proj featured">
+              <i class="bi bi-tree icon"></i>
+              <span class="badge-year">Tese de doutorado</span>
+              <h3>Gêmeo digital de florestas com LiDAR</h3>
+              <p>Integração de varreduras LiDAR aéreas e terrestres (GeoSLAM) para reconstruir digitalmente a estrutura
+                de áreas florestais e acompanhar sua dinâmica.</p>
+            </article>
+          </div>
+          <div class="col-lg-6 reveal">
+            <article class="card-proj featured">
+              <i class="bi bi-bar-chart-steps icon"></i>
+              <span class="badge-year">Projeto de pesquisa · 2026 – atual</span>
+              <h3>Biomassa arbórea com LiDAR aéreo e terrestre</h3>
+              <p>Estimativa de biomassa de árvores a partir de nuvens de pontos, combinando sensores aéreos e terrestres.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="card-proj">
+              <i class="bi bi-people icon"></i>
+              <span class="badge-year">Extensão · 2013 – 2016</span>
+              <h3>GEDS</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="card-proj">
+              <i class="bi bi-grid-3x3-gap icon"></i>
+              <span class="badge-year">Extensão</span>
+              <h3>Mosaico tecnológico educacional</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="card-proj">
+              <i class="bi bi-lightbulb icon"></i>
+              <span class="badge-year">Extensão</span>
+              <h3>PAI</h3>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3 reveal">
+            <article class="card-proj">
+              <i class="bi bi-broadcast icon"></i>
+              <span class="badge-year">Extensão</span>
+              <h3>EDUCOM</h3>
+            </article>
+          </div>
+        </div>
+        <!-- TODO: seção de publicações selecionadas (aguardando lista do Marcel) -->
+      </div>
+    </section>
+
+    <!-- Prêmios -->
+    <section id="premios" class="section">
+      <div class="container">
+        <h2 class="section-title reveal">Prêmios e distinções</h2>
+        <div class="row g-4">
+          <div class="col-md-6 reveal">
+            <div class="award">
+              <i class="bi bi-trophy"></i>
+              <div>
+                <h3>Trabalho destaque · LiDAR</h3>
+                <p>Reconhecimento de trabalho sobre LiDAR em evento em Sinop (R-7), 2025.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 reveal">
+            <div class="award">
+              <i class="bi bi-award"></i>
+              <div>
+                <h3>Professor Destaque · FAPAN (10×)</h3>
+                <p>Eleito professor destaque dez vezes entre 2014 e 2017.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section section-alt">
+      <div class="container text-center">
+        <h2 class="section-title reveal">Contato</h2>
+        <p class="lead reveal mb-4">Interessado em pesquisa, parcerias ou orientação? Escreva para mim.</p>
+        <a href="mailto:marcel.dias@ifmt.edu.br" class="btn btn-accent btn-lg mb-5 reveal"><i class="bi bi-envelope"></i> marcel.dias@ifmt.edu.br</a>
+        <div class="social reveal">
+          <a href="http://lattes.cnpq.br/2618362345115021" target="_blank" rel="noopener" aria-label="Currículo Lattes"><i class="bi bi-mortarboard"></i><span>Lattes</span></a>
+          <a href="https://orcid.org/0000-0001-8004-000X" target="_blank" rel="noopener" aria-label="ORCID"><i class="bi bi-person-badge"></i><span>ORCID</span></a>
+          <a href="https://www.linkedin.com/in/marceljdias/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i><span>LinkedIn</span></a>
+          <a href="https://www.youtube.com/c/ProfessorMarcel" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i><span>YouTube</span></a>
+          <a href="https://www.instagram.com/marceldiasprof" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i><span>Instagram</span></a>
+          <a href="https://www.marceldias.com.br/" target="_blank" rel="noopener" aria-label="Site marceldias.com.br"><i class="bi bi-globe2"></i><span>Site</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© <span id="ano">2026</span> Marcel Jesus Dias</span>
+      <span>Dados do <a href="http://lattes.cnpq.br/2618362345115021" target="_blank" rel="noopener">Currículo Lattes</a> · imagem de fundo: nuvem de pontos ilustrativa</span>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
