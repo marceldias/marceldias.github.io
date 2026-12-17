@@ -104,3 +104,13 @@ a { color: var(--accent); }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
 @media (max-width: 991.98px) { .hero-photo { max-width: 240px; } }
+
+/* Publicações */
+.pubs { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.pub { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: .75rem; padding: 1.25rem 1.5rem; }
+.pub-meta { display: flex; align-items: center; gap: .75rem; margin-bottom: .4rem; }
+.pub-meta .badge-year { margin-bottom: 0; }
+.pub-type { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
+.pub h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: .35rem; }
+.pub-authors { color: var(--muted) !important; font-size: .9rem; margin-bottom: .15rem; line-height: 1.5 !important; }
+.pub-venue { color: var(--accent-2) !important; font-size: .9rem; margin: 0; line-height: 1.5 !important; font-style: italic; }
